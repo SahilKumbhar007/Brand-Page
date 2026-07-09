@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+:root{
+    --red:#d01c28;
+    --gray:#2e2e2e;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+button{
+    all:unset;
+    padding:6px 16px;
+    background:var(--red);
+    height:32px;
+    color:white;
+    font-weight:500;
+    cursor:pointer;
+}
+
+.container{
+    max-width:1280px;
+    margin:0 auto;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    height:72px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:24px;
+}
+
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    height:calc(100vh - 72px);
+}
+
+.hero-content{
+    display:flex;
+    flex-direction:column;
+    gap:36px;
+}
+
+.hero h1{
+    padding-top: 50px;
+    font-size:100px;
+    font-weight:800;
+    line-height:100px;
+    max-width:600px;
+    width: 1000px;
+}
+
+.hero p{
+    font-weight:600;
+    color:var(--gray);
+    max-width:400px;
+    width: 500px;
+
+}
+
+.hero-btn{
+    display:flex;
+    gap:40px;
+}
+
+.secondary-btn{
+    background:transparent;
+    color:var(--gray);
+    border:1px solid gray;
+}
+
+.shopping p{
+    font-size:14px;
+    margin-bottom:8px;
+}
+
+.brand-icons{
+    display:flex;
+    gap:16px;
+    padding-bottom: 50px;
+}
+
+.hero-image img{
+    width:500px;
+}
+ul li:hover {
+    color:red;
+}
+.second{
+    padding-left: 100px;
+    padding-top: 50px;
+ 
+}
